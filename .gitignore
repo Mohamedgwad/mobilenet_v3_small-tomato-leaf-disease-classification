@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Datasets
+Balanced_Classifier_64/
+Final_Classifier_64_256px/
+PlantVillage/
+leak_free_Balanced_Split_64/
+leak_proved/
+leakv2_free_Balanced_Split_64/
+test/
+
+# Trained Model Parameters
+model_parameters/
+
+# OS / System / IDEs
+.DS_Store
+.vscode/
+.idea/
+.nomedia
+
+# Keep results (do not ignore results directory)
+# results/ is explicitly tracked
+
+# Ignore python files (keep only notebooks)
+app.py
+app2.py
+converter.py
+cross_test_plantvillage_on_leakproved.py
+model.py
+

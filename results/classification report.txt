@@ -1,0 +1,129 @@
+Balanced_Classifier_64 Classification Report:
+                      precision    recall  f1-score   support
+
+      bacterial_spot       1.00      0.99      1.00      2694
+        early_blight       0.99      0.99      0.99      2604
+             healthy       0.99      0.99      0.99      2688
+         late_blight       0.99      0.99      0.99      2725
+          leaf_miner       0.98      0.98      0.98      2721
+           leaf_mold       1.00      1.00      1.00      2582
+magnesium_deficiency       0.99      0.98      0.99      2781
+        mosaic_virus       0.99      1.00      1.00      2748
+       septoria_spot       1.00      1.00      1.00      2684
+        spider_mites       1.00      1.00      1.00      2623
+  spotted_wilt_virus       0.98      0.99      0.99      2727
+         target_spot       1.00      1.00      1.00      2808
+    yellow_leaf_curl       1.00      1.00      1.00      2715
+
+            accuracy                           0.99     35100
+           macro avg       0.99      0.99      0.99     35100
+        weighted avg       0.99      0.99      0.99     35100
+
+
+
+leak_proved Classification Report:
+                       precision    recall  f1-score   support
+
+              Healthy       1.00      1.00      1.00         1
+          Late_blight       1.00      1.00      1.00        13
+           Leaf Miner       0.81      0.73      0.77        30
+ Magnesium Deficiency       0.97      0.98      0.97      1157
+  Nitrogen Deficiency       0.82      0.91      0.86       206
+Pottassium Deficiency       0.67      0.06      0.11        33
+   Spotted Wilt Virus       0.77      0.62      0.69        16
+        Tuta_absoluta       0.91      0.92      0.91       357
+
+             accuracy                           0.93      1813
+            macro avg       0.87      0.78      0.79      1813
+         weighted avg       0.93      0.93      0.93      1813
+
+
+Final_Classifier_64_256px Classification Report:
+                      precision    recall  f1-score   support
+
+      bacterial_spot       0.98      0.98      0.98       921
+        early_blight       0.97      0.98      0.97       762
+           gray_mold       0.86      0.60      0.71        20
+             healthy       0.98      0.98      0.98       820
+         late_blight       0.97      0.96      0.97      1025
+          leaf_miner       0.98      0.97      0.98      2626
+           leaf_mold       0.99      0.99      0.99       784
+magnesium_deficiency       0.91      0.96      0.94      1046
+        mosaic_virus       0.99      0.98      0.98       567
+ nitrogen_deficiency       0.87      0.79      0.83       115
+potassium_deficiency       0.93      0.84      0.88        74
+      powdery_mildew       0.99      0.99      0.99       137
+       septoria_spot       0.99      0.98      0.98       817
+        spider_mites       1.00      1.00      1.00       679
+  spotted_wilt_virus       0.96      0.97      0.96      1328
+         target_spot       1.00      1.00      1.00       652
+    yellow_leaf_curl       1.00      1.00      1.00      1097
+
+            accuracy                           0.98     13470
+           macro avg       0.96      0.94      0.95     13470
+        weighted avg       0.98      0.98      0.97     13470
+
+
+
+PlantVillage Classification Report:
+                                             precision    recall  f1-score   support
+
+                      Tomato_Bacterial_spot       1.00      1.00      1.00       330
+                        Tomato_Early_blight       0.98      1.00      0.99       145
+                         Tomato_Late_blight       1.00      1.00      1.00       287
+                           Tomato_Leaf_Mold       0.99      0.99      0.99       143
+                  Tomato_Septoria_leaf_spot       1.00      1.00      1.00       260
+Tomato_Spider_mites_Two_spotted_spider_mite       1.00      1.00      1.00       230
+                        Tomato__Target_Spot       1.00      0.99      0.99       203
+      Tomato__Tomato_YellowLeaf__Curl_Virus       1.00      1.00      1.00       521
+                Tomato__Tomato_mosaic_virus       1.00      1.00      1.00        59
+                             Tomato_healthy       1.00      1.00      1.00       225
+
+                                   accuracy                           1.00      2403
+                                  macro avg       1.00      1.00      1.00      2403
+                               weighted avg       1.00      1.00      1.00      2403
+
+
+
+
+
+
+leak_free_Balanced_Split_64 Classification Report:
+                      precision    recall  f1-score   support
+
+      bacterial_spot       0.99      0.98      0.99       968
+        early_blight       0.98      0.98      0.98       744
+             healthy       0.99      0.99      0.99       812
+         late_blight       0.99      0.98      0.98      1014
+          leaf_miner       0.98      0.98      0.98      2690
+           leaf_mold       1.00      1.00      1.00       756
+magnesium_deficiency       0.97      0.97      0.97      1068
+        mosaic_virus       0.99      0.99      0.99       587
+       septoria_spot       0.98      0.99      0.99       781
+        spider_mites       1.00      1.00      1.00       642
+  spotted_wilt_virus       0.97      0.98      0.98      1312
+         target_spot       1.00      1.00      1.00       654
+    yellow_leaf_curl       1.00      1.00      1.00      1103
+
+            accuracy                           0.99     13131
+           macro avg       0.99      0.99      0.99     13131
+        weighted avg       0.99      0.99      0.99     13131
+        
+        
+        
+        
+Classification Report (PlantVillage model on leak_proved):
+                       precision    recall  f1-score   support
+
+              Healthy       0.00      0.00      0.00         1
+          Late_blight       0.00      0.00      0.00        13
+           Leaf Miner       0.02      0.67      0.03        30
+ Magnesium Deficiency       0.80      0.00      0.01      1157
+  Nitrogen Deficiency       0.00      0.00      0.00       206
+Pottassium Deficiency       0.00      0.00      0.00        33
+   Spotted Wilt Virus       0.00      0.00      0.00        16
+        Tuta_absoluta       0.10      0.08      0.09       357
+
+             accuracy                           0.03      1813
+            macro avg       0.12      0.09      0.02      1813
+         weighted avg       0.53      0.03      0.02      1813

@@ -1,0 +1,20 @@
+[2026-05-06 22:56:45] Run: Final_Classifier_64_256px | Train: 100.00% | Val: 97.57% | Test: 97.51%
+[2026-05-07 05:20:11] Run: leak_proved | Train: 100.00% | Val: 93.97% | Test: 93.38%
+[2026-05-08 01:39:50] Run: Balanced_Classifier_64 | Train: 100.00% | Val: 99.49% | Test: 99.37%%
+[2026-05-08 04:13:24] Run: PlantVillage | Train: 100.00% | Val: 99.58% | Test: 99.71%
+
+
+open source models on thier own data sets
+[2026-06-17 00:02:39] Run: leak_free_Balanced_Split_64 | Train: 100.00% | Val: 98.44% | Test: 98.62%
+
+
+
+
+[2026-06-17 23:41:11] Run: PlantVillage_3 | Train: 100.00% | Val: 99.67% | Test: 99.54% (24 epoch)
+[2026-06-17 23:53:01] Run: PlantVillage_4 | Train: 99.67% | Val: 99.08% | Test: 98.46% (6 epoch)
+[2026-06-18 00:23:15] Run: leak_free_Balanced_Split_64_1 | Train: 98.05% | Val: 96.62% | Test: 96.81% (3 epoch)
+[2026-06-19 01:06:31] Run: leakv2_free_Balanced_Split_64_2 | Train: 98.94% | Val: 97.65% | Test: 97.78% (22 epoch)
+[2026-06-20 01:21:27] Run: leak_proved_2 | Train: 98.58% | Val: 92.28% | Test: 89.35% (5 epoch)
+
+[2026-06-22 03:02:54] Run: PlantVillage_on_leak_proved | Train(PV): 99.75% | Val(PV): 98.88% | Test(leak_proved): 64.29%
+[2026-06-22 03:03:40] Run: PlantVillage_on_leak_proved | Train(PV): 100.00% | Val(PV): 99.58% | Test(leak_proved): 78.57%
